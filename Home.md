@@ -10,7 +10,7 @@ Localization of interfaces with transliteration in the search-box
 Custom meta fields and filters
 Other features like proofreading, approvals etc can be configured easily.
 
-Support or Contact
-Email: info@carvingit.com
+## Support or Contact
 
+Email: info@carvingit.com
 Phone: +91 94201 21704
