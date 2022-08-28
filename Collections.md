@@ -71,7 +71,7 @@ This feature is used to configure the display column, search fields, notificatio
 
 ![image](https://user-images.githubusercontent.com/109418923/187070655-85c9d4cf-eb48-4cb7-ad65-d6b15fc5b5a4.png)
 
-#Display column 
+# Display column 
 Tick the checkboxes to select the display columns.
 The default display columns are Type, Title, Size and Creation Time.
 In addition to above list , the cataloging fields are added.
@@ -79,4 +79,112 @@ In addition to above list , the cataloging fields are added.
 ![image](https://user-images.githubusercontent.com/109418923/187070675-f6fe1ee7-102e-4ee4-a859-3506747e423c.png)
 
 _Display columns_ 
+
+# Search Fields 
+
+Tick the checkboxes to select Search Fields.
+
+![image](https://user-images.githubusercontent.com/109418923/187070750-71d58676-6c71-4296-b9f5-a3b948a9b42f.png)
+
+_Search fields_
+
+The selected Search Fields appear as filter as shown in below screenshot.
+
+![image](https://user-images.githubusercontent.com/109418923/187070773-6014e6bc-8e07-41e0-b9a0-0203a77de6a3.png)
+
+# Notifications 
+
+Using this feature slack webhook URL can be configured for a notification when there is update in collections.
+
+![image](https://user-images.githubusercontent.com/109418923/187070809-cf1b9859-0d02-4dfe-b201-61196a658eac.png)
+
+# IMAP Settings
+
+An email can be configured for importing the documents in collection.  All document sent to this email as attachment will be imported in the collection. 
+
+![image](https://user-images.githubusercontent.com/109418923/187070833-7a03269b-320c-4237-8c4c-2a19285b2f5b.png)
+
+_IMAP settings_
+
+
+# New Child Collections ![image](https://user-images.githubusercontent.com/109418923/187070833-7a03269b-320c-4237-8c4c-2a19285b2f5b.png)
+
+Collection within a collection can be created using this feature.
+
+![image](https://user-images.githubusercontent.com/109418923/187070840-3ef2eef0-dedd-4c9f-8667-704c9a4815c2.png)
+
+_Creating a new child collection_
+
+Click  ![image](https://user-images.githubusercontent.com/109418923/187070871-f93c0525-fa76-468c-ab0f-84b7002462e4.png) icon to view child /sub collections. 
+
+![image](https://user-images.githubusercontent.com/109418923/187070882-d2d467ea-59a6-46cf-aed1-71b1230586af.png)
+
+_Accessing the child collections _
+
+# New Document ![image](https://user-images.githubusercontent.com/109418923/187070900-2cec74c7-0788-4372-a849-f3b277c088ef.png)
+
+New documents from your computer can be uploaded using this feature.
+
+![image](https://user-images.githubusercontent.com/109418923/187070928-b987274f-d465-4997-b631-0d324b035dfb.png)
+
+_Uploading a new document_
+
+# Import via URL  ![image](https://user-images.githubusercontent.com/109418923/187070947-4e383ef8-af2c-436b-8abf-a2f08cdf6024.png)
+
+New documents can be uploaded by providing a URL using this feature.
+
+![image](https://user-images.githubusercontent.com/109418923/187070957-4fa830e2-332a-4b20-9564-753a394bcb90.png)
+
+_Importing via public URL_
+
+# Set Filters ![image](https://user-images.githubusercontent.com/109418923/187070998-1ed9065e-38a7-43b8-a5bf-deb186ca0206.png)
+
+Different filters can be configured using this feature.
+
+![image](https://user-images.githubusercontent.com/109418923/187071013-b8d8f3d3-1a06-4796-be52-c1f075727875.png)
+
+_Defining  a new filer_
+
+Select the filter from drop down. (New filters can be added in drop down menu by using “manage cataloging fields feature”.) 
+
+![image](https://user-images.githubusercontent.com/109418923/187071037-ec38a241-1ffc-4370-9b3f-0a7801f5fcde.png)
+
+_Defining a new filer_
+
+Type the filtering value to be set eg. Asdfsdf. Click on “ADD” and then “Done” button   
+
+![image](https://user-images.githubusercontent.com/109418923/187071057-f7ddba30-b8c5-4789-bdec-3a4fb3b8f4aa.png)
+
+_Defining a new filer_
+
+This newly created filter is added as shown in below screenshot.
+![image](https://user-images.githubusercontent.com/109418923/187071078-804ea360-3c6c-4958-87b3-891d3d1e32e5.png)
+
+_Defining a new filer_
+
+# Export collections to csv   ![image](https://user-images.githubusercontent.com/109418923/187071107-0006b493-5968-4bd3-b202-821371044fa4.png)
+
+Use this feature to export collections to csv file.  The downloaded file can be found in download folder on user’s computer.
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+ 
+
 
