@@ -162,7 +162,7 @@ This newly created filter is added as shown in below screenshot.
 
 _Defining a new filer_
 
-### Export collections to csv   ![image](https://user-images.githubusercontent.com/109418923/187071107-0006b493-5968-4bd3-b202-821371044fa4.png)
+### 3.3.8 Export collections to csv   ![image](https://user-images.githubusercontent.com/109418923/187071107-0006b493-5968-4bd3-b202-821371044fa4.png)
 
 Use this feature to export collections to csv file.  The downloaded file can be found in download folder on user’s computer.
 
