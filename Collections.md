@@ -20,7 +20,7 @@ Various configurations features are provided to customize collection view.
 
 ![image](https://user-images.githubusercontent.com/109418923/187069933-fd824bd0-67e4-486b-b06e-4aa35ad3239e.png)
 
-_Configuration icons_
+_collection configuration features icons_
 
 # Manage User collection  ![image](https://user-images.githubusercontent.com/109418923/187070109-dc41f596-4bfb-4024-a894-dd2549b8d928.png)
 
@@ -30,3 +30,26 @@ Users for collection can be added with this feature and various permissions can 
 ![image](https://user-images.githubusercontent.com/109418923/187069978-e12c954d-b77e-4912-83f7-2022c07a4227.png)
 
 _Collection users_
+
+Click the  ![image](https://user-images.githubusercontent.com/109418923/187070188-d87a5c39-9e1a-46b6-ac03-6bbac2d29b43.png) icon to add user to collection and provide permissions
+![image](https://user-images.githubusercontent.com/109418923/187070201-b45798e1-b45c-48b3-9160-05c08811c237.png)
+
+_User permission_
+
+Click ![image](https://user-images.githubusercontent.com/109418923/187070238-6b9ef07a-1891-45dd-81b9-1692d6a5b22f.png) icon to edit existing User ID and associated permission.
+![image](https://user-images.githubusercontent.com/109418923/187070260-0ed8d4d0-9ccb-4cf1-a302-dd0e43e80439.png)
+
+_User permissions_
+
+Click ![image](https://user-images.githubusercontent.com/109418923/187070282-9b57ae5c-763d-4164-8a5e-bebe3faa7011.png) icon to delete users of the collection. 
+
+# Manage cataloging fields of collection ![image](https://user-images.githubusercontent.com/109418923/187070337-b64f1e8c-0922-41eb-867d-e833b8d77f44.png)
+
+Cataloging fields needed for document categorization can be defined using this feature. 
+
+![image](https://user-images.githubusercontent.com/109418923/187070358-bfd4335d-e441-4fdc-81b5-f124e673effb.png)
+
+_Cataloging fields_
+
+
+  
