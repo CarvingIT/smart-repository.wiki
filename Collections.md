@@ -22,7 +22,7 @@ Various configurations features are provided to customize collection view.
 
 _collection configuration features icons_
 
-# Manage User collection  ![image](https://user-images.githubusercontent.com/109418923/187070109-dc41f596-4bfb-4024-a894-dd2549b8d928.png)
+## Manage User collection  ![image](https://user-images.githubusercontent.com/109418923/187070109-dc41f596-4bfb-4024-a894-dd2549b8d928.png)
 
 
 Users for collection can be added with this feature and various permissions can be provided to user.
