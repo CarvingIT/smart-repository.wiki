@@ -43,7 +43,7 @@ _User permissions_
 
 Click ![image](https://user-images.githubusercontent.com/109418923/187070282-9b57ae5c-763d-4164-8a5e-bebe3faa7011.png) icon to delete users of the collection. 
 
-# Manage cataloging fields of collection ![image](https://user-images.githubusercontent.com/109418923/187070337-b64f1e8c-0922-41eb-867d-e833b8d77f44.png)
+# Manage cataloging fields of a collection ![image](https://user-images.githubusercontent.com/109418923/187070337-b64f1e8c-0922-41eb-867d-e833b8d77f44.png)
 
 Cataloging fields needed for document categorization can be defined using this feature. 
 
@@ -51,5 +51,11 @@ Cataloging fields needed for document categorization can be defined using this f
 
 _Cataloging fields_
 
+Cataloging fields can be added by clicking ![image](https://user-images.githubusercontent.com/109418923/187070475-f360496c-a309-47bf-985f-36152bf07a21.png)icon.
+
+![image](https://user-images.githubusercontent.com/109418923/187070494-6a27781c-fb51-4c3a-a889-839add8a14f7.png)
+
+![image](https://user-images.githubusercontent.com/109418923/187070509-3d098d5f-aa45-42bb-a4c4-788018b8c5a2.png)
+_Field types_  
 
   
