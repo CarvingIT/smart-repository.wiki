@@ -1,4 +1,4 @@
-# 3.1.	What is a Collection
+# What is a Collection
 
 A collection is an organization of documents with different categories.  User can create as many categories as needed for storing different kinds of documents.  
 
