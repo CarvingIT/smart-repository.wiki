@@ -43,7 +43,7 @@ _User permissions_
 
 Click ![image](https://user-images.githubusercontent.com/109418923/187070282-9b57ae5c-763d-4164-8a5e-bebe3faa7011.png) icon to delete users of the collection. 
 
-# Manage Cataloging Fields Of a collection ![image](https://user-images.githubusercontent.com/109418923/187070337-b64f1e8c-0922-41eb-867d-e833b8d77f44.png)
+## Manage Cataloging Fields Of a collection ![image](https://user-images.githubusercontent.com/109418923/187070337-b64f1e8c-0922-41eb-867d-e833b8d77f44.png)
 
 Cataloging fields needed for document categorization can be defined using this feature. 
 
@@ -65,13 +65,13 @@ While Numeric, Date, Text are self explanatory fields types as the name suggests
 
 The newly defined cataloging fields appear in “settings” feature in Display columns and Search Fields. 
 
-# Settings  ![image](https://user-images.githubusercontent.com/109418923/187070632-e4f01dc1-9ec8-4f9e-a742-5605ffda8aad.png)
+## Settings  ![image](https://user-images.githubusercontent.com/109418923/187070632-e4f01dc1-9ec8-4f9e-a742-5605ffda8aad.png)
 
 This feature is used to configure the display column, search fields, notifications and IMAP settings.
 
 ![image](https://user-images.githubusercontent.com/109418923/187070655-85c9d4cf-eb48-4cb7-ad65-d6b15fc5b5a4.png)
 
-# Display column 
+### Display column 
 Tick the checkboxes to select the display columns.
 The default display columns are Type, Title, Size and Creation Time.
 In addition to above list , the cataloging fields are added.
