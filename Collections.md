@@ -80,7 +80,7 @@ In addition to above list , the cataloging fields are added.
 
 _Display columns_ 
 
-# Search Fields 
+### Search Fields 
 
 Tick the checkboxes to select Search Fields.
 
@@ -92,13 +92,13 @@ The selected Search Fields appear as filter as shown in below screenshot.
 
 ![image](https://user-images.githubusercontent.com/109418923/187070773-6014e6bc-8e07-41e0-b9a0-0203a77de6a3.png)
 
-# Notifications 
+### Notifications 
 
 Using this feature slack webhook URL can be configured for a notification when there is update in collections.
 
 ![image](https://user-images.githubusercontent.com/109418923/187070809-cf1b9859-0d02-4dfe-b201-61196a658eac.png)
 
-# IMAP Settings
+### IMAP Settings
 
 An email can be configured for importing the documents in collection.  All document sent to this email as attachment will be imported in the collection. 
 
@@ -107,7 +107,7 @@ An email can be configured for importing the documents in collection.  All docum
 _IMAP settings_
 
 
-# New Child Collections ![image](https://user-images.githubusercontent.com/109418923/187070833-7a03269b-320c-4237-8c4c-2a19285b2f5b.png)
+### New Child Collections ![image](https://user-images.githubusercontent.com/109418923/187070833-7a03269b-320c-4237-8c4c-2a19285b2f5b.png)
 
 Collection within a collection can be created using this feature.
 
@@ -121,7 +121,7 @@ Click  ![image](https://user-images.githubusercontent.com/109418923/187070871-f9
 
 _Accessing the child collections _
 
-# New Document ![image](https://user-images.githubusercontent.com/109418923/187070900-2cec74c7-0788-4372-a849-f3b277c088ef.png)
+### New Document ![image](https://user-images.githubusercontent.com/109418923/187070900-2cec74c7-0788-4372-a849-f3b277c088ef.png)
 
 New documents from your computer can be uploaded using this feature.
 
@@ -129,7 +129,7 @@ New documents from your computer can be uploaded using this feature.
 
 _Uploading a new document_
 
-# Import via URL  ![image](https://user-images.githubusercontent.com/109418923/187070947-4e383ef8-af2c-436b-8abf-a2f08cdf6024.png)
+### Import via URL  ![image](https://user-images.githubusercontent.com/109418923/187070947-4e383ef8-af2c-436b-8abf-a2f08cdf6024.png)
 
 New documents can be uploaded by providing a URL using this feature.
 
@@ -137,7 +137,7 @@ New documents can be uploaded by providing a URL using this feature.
 
 _Importing via public URL_
 
-# Set Filters ![image](https://user-images.githubusercontent.com/109418923/187070998-1ed9065e-38a7-43b8-a5bf-deb186ca0206.png)
+### Set Filters ![image](https://user-images.githubusercontent.com/109418923/187070998-1ed9065e-38a7-43b8-a5bf-deb186ca0206.png)
 
 Different filters can be configured using this feature.
 
@@ -162,7 +162,7 @@ This newly created filter is added as shown in below screenshot.
 
 _Defining a new filer_
 
-# Export collections to csv   ![image](https://user-images.githubusercontent.com/109418923/187071107-0006b493-5968-4bd3-b202-821371044fa4.png)
+### Export collections to csv   ![image](https://user-images.githubusercontent.com/109418923/187071107-0006b493-5968-4bd3-b202-821371044fa4.png)
 
 Use this feature to export collections to csv file.  The downloaded file can be found in download folder on user’s computer.
 
