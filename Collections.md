@@ -43,7 +43,7 @@ _User permissions_
 
 Click ![image](https://user-images.githubusercontent.com/109418923/187070282-9b57ae5c-763d-4164-8a5e-bebe3faa7011.png) icon to delete users of the collection. 
 
-# Manage cataloging fields of a collection ![image](https://user-images.githubusercontent.com/109418923/187070337-b64f1e8c-0922-41eb-867d-e833b8d77f44.png)
+# Manage Cataloging Fields Of a collection ![image](https://user-images.githubusercontent.com/109418923/187070337-b64f1e8c-0922-41eb-867d-e833b8d77f44.png)
 
 Cataloging fields needed for document categorization can be defined using this feature. 
 
@@ -58,4 +58,25 @@ Cataloging fields can be added by clicking ![image](https://user-images.githubus
 ![image](https://user-images.githubusercontent.com/109418923/187070509-3d098d5f-aa45-42bb-a4c4-788018b8c5a2.png)
 _Field types_  
 
-  
+The different field types options available are Text, Numeric, select from options, Date and Select with custom input.
+
+While Numeric, Date, Text are self explanatory fields types as the name suggests.
+“Select from options” field type can be used when multiple options needed to be defined for the cataloging fields e.g. Gender field type with options as Male, Female.
+
+The newly defined cataloging fields appear in “settings” feature in Display columns and Search Fields. 
+
+# Settings  ![image](https://user-images.githubusercontent.com/109418923/187070632-e4f01dc1-9ec8-4f9e-a742-5605ffda8aad.png)
+
+This feature is used to configure the display column, search fields, notifications and IMAP settings.
+
+![image](https://user-images.githubusercontent.com/109418923/187070655-85c9d4cf-eb48-4cb7-ad65-d6b15fc5b5a4.png)
+
+#Display column 
+Tick the checkboxes to select the display columns.
+The default display columns are Type, Title, Size and Creation Time.
+In addition to above list , the cataloging fields are added.
+
+![image](https://user-images.githubusercontent.com/109418923/187070675-f6fe1ee7-102e-4ee4-a859-3506747e423c.png)
+
+_Display columns_ 
+
