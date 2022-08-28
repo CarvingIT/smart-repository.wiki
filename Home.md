@@ -1,4 +1,7 @@
 # Welcome to Smart Repository
+
+![image](https://user-images.githubusercontent.com/109418923/187071971-fd173906-fac1-4126-b23a-27497b8d7349.png)
+
 Smart Repository is a tool for building Knowledge Bases. It is designed to serve as an institutional repository of digital content. Many different kind of files are supported.
 
 ## Features
