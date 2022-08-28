@@ -43,7 +43,7 @@ _User permissions_
 
 Click ![image](https://user-images.githubusercontent.com/109418923/187070282-9b57ae5c-763d-4164-8a5e-bebe3faa7011.png) icon to delete users of the collection. 
 
-## Manage Cataloging Fields Of a collection ![image](https://user-images.githubusercontent.com/109418923/187070337-b64f1e8c-0922-41eb-867d-e833b8d77f44.png)
+## 3.2 Manage Cataloging Fields Of a collection ![image](https://user-images.githubusercontent.com/109418923/187070337-b64f1e8c-0922-41eb-867d-e833b8d77f44.png)
 
 Cataloging fields needed for document categorization can be defined using this feature. 
 
@@ -65,13 +65,13 @@ While Numeric, Date, Text are self explanatory fields types as the name suggests
 
 The newly defined cataloging fields appear in “settings” feature in Display columns and Search Fields. 
 
-## Settings  ![image](https://user-images.githubusercontent.com/109418923/187070632-e4f01dc1-9ec8-4f9e-a742-5605ffda8aad.png)
+## 3.3 Settings  ![image](https://user-images.githubusercontent.com/109418923/187070632-e4f01dc1-9ec8-4f9e-a742-5605ffda8aad.png)
 
 This feature is used to configure the display column, search fields, notifications and IMAP settings.
 
 ![image](https://user-images.githubusercontent.com/109418923/187070655-85c9d4cf-eb48-4cb7-ad65-d6b15fc5b5a4.png)
 
-### Display column 
+### 3.3.1 Display column 
 Tick the checkboxes to select the display columns.
 The default display columns are Type, Title, Size and Creation Time.
 In addition to above list , the cataloging fields are added.
@@ -80,7 +80,7 @@ In addition to above list , the cataloging fields are added.
 
 _Display columns_ 
 
-### Search Fields 
+### 3.3.2 Search Fields 
 
 Tick the checkboxes to select Search Fields.
 
@@ -92,13 +92,13 @@ The selected Search Fields appear as filter as shown in below screenshot.
 
 ![image](https://user-images.githubusercontent.com/109418923/187070773-6014e6bc-8e07-41e0-b9a0-0203a77de6a3.png)
 
-### Notifications 
+### 3.3.3 Notifications 
 
 Using this feature slack webhook URL can be configured for a notification when there is update in collections.
 
 ![image](https://user-images.githubusercontent.com/109418923/187070809-cf1b9859-0d02-4dfe-b201-61196a658eac.png)
 
-### IMAP Settings
+### 3.3.4 IMAP Settings
 
 An email can be configured for importing the documents in collection.  All document sent to this email as attachment will be imported in the collection. 
 
@@ -107,7 +107,7 @@ An email can be configured for importing the documents in collection.  All docum
 _IMAP settings_
 
 
-### New Child Collections ![image](https://user-images.githubusercontent.com/109418923/187070833-7a03269b-320c-4237-8c4c-2a19285b2f5b.png)
+### 3.3.5 New Child Collections ![image](https://user-images.githubusercontent.com/109418923/187070833-7a03269b-320c-4237-8c4c-2a19285b2f5b.png)
 
 Collection within a collection can be created using this feature.
 
@@ -121,7 +121,7 @@ Click  ![image](https://user-images.githubusercontent.com/109418923/187070871-f9
 
 _Accessing the child collections _
 
-### New Document ![image](https://user-images.githubusercontent.com/109418923/187070900-2cec74c7-0788-4372-a849-f3b277c088ef.png)
+### 3.3.6 New Document ![image](https://user-images.githubusercontent.com/109418923/187070900-2cec74c7-0788-4372-a849-f3b277c088ef.png)
 
 New documents from your computer can be uploaded using this feature.
 
@@ -129,7 +129,7 @@ New documents from your computer can be uploaded using this feature.
 
 _Uploading a new document_
 
-### Import via URL  ![image](https://user-images.githubusercontent.com/109418923/187070947-4e383ef8-af2c-436b-8abf-a2f08cdf6024.png)
+### 3.3.6 Import via URL  ![image](https://user-images.githubusercontent.com/109418923/187070947-4e383ef8-af2c-436b-8abf-a2f08cdf6024.png)
 
 New documents can be uploaded by providing a URL using this feature.
 
@@ -137,7 +137,7 @@ New documents can be uploaded by providing a URL using this feature.
 
 _Importing via public URL_
 
-### Set Filters ![image](https://user-images.githubusercontent.com/109418923/187070998-1ed9065e-38a7-43b8-a5bf-deb186ca0206.png)
+### 3.3.7 Set Filters ![image](https://user-images.githubusercontent.com/109418923/187070998-1ed9065e-38a7-43b8-a5bf-deb186ca0206.png)
 
 Different filters can be configured using this feature.
 
