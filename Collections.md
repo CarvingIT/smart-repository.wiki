@@ -1,4 +1,4 @@
-# What is a Collection
+# 1. What is a Collection
 
 A collection is an organization of documents with different categories.  User can create as many categories as needed for storing different kinds of documents.  
 
@@ -7,14 +7,14 @@ A short description can be provided to describe the document categories. Total n
 
 _Collection home page with different collection “Misc documents”, “Demo web resources”, “Research papers” “Private collection ” “EDS Books”_
 
-# Inside a Collection
+# 2. Inside a Collection
 
 List of all uploaded documents is displayed inside a collection. Navigation is provided to traverse through the document list.
 ![image](https://user-images.githubusercontent.com/109418923/187069899-2d99c8ed-af70-41d1-be45-b44ef9ea9d23.png)
 
 “Research papers” collection view 
 
-# Collection Configuration Features
+# 3. Collection Configuration Features
 
 Various configurations features are provided to customize collection view. 
 
@@ -22,7 +22,7 @@ Various configurations features are provided to customize collection view.
 
 _collection configuration features icons_
 
-## Manage User collection  ![image](https://user-images.githubusercontent.com/109418923/187070109-dc41f596-4bfb-4024-a894-dd2549b8d928.png)
+## 3.1 Manage User collection  ![image](https://user-images.githubusercontent.com/109418923/187070109-dc41f596-4bfb-4024-a894-dd2549b8d928.png)
 
 
 Users for collection can be added with this feature and various permissions can be provided to user.
